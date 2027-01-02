@@ -3,12 +3,61 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
   <title>CashPlus Market</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>CashPlus Market</h1>
-  <p>Bienvenue sur notre plateforme.</p>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script src="config.js"></script>
-<script src="app.js"></script></body>
+
+  <header class="header">
+    <h1>CashPlus Market</h1>
+    <p>Votre marché en ligne</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="#accueil">Accueil</a>
+    <a href="#produits">Produits</a>
+    <a href="#boutiques">Boutiques</a>
+    <a href="#profil">Profil</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="accueil">
+      <h2>Bienvenue sur CashPlus Market</h2>
+      <p>Découvrez nos produits et nos boutiques.</p>
+      <a class="btn" href="#produits">Découvrir</a>
+    </section>
+
+    <section class="section" id="produits">
+      <h2>Nos produits</h2>
+      <div id="product-list">
+        <p>Chargement des produits...</p>
+      </div>
+    </section>
+
+    <section class="section" id="boutiques">
+      <h2>Nos boutiques</h2>
+      <div id="store-list">
+        Découvrez nos boutiques.
+      </div>
+    </section>
+
+    <section class="section" id="profil">
+      <h2>Mon profil</h2>
+      <div id="profile-content">
+        Connectez-vous pour accéder à votre profil.
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2027 CashPlus Market</p>
+    <p>Votre confiance, notre priorité.</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+
+</body>
 </html>
